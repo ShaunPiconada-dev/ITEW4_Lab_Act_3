@@ -7,6 +7,7 @@ import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
+import com.example.componentkit.ui.showcase.ComponentShowcaseScreen
 import com.example.componentkit.ui.theme.AppTheme
 
 class MainActivity : ComponentActivity() {
